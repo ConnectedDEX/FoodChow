@@ -23,25 +23,7 @@ FoodChow is a Flutter food-ordering app for Android. It loads a live restaurant 
 
 > **Full ordering walkthrough (about 3 minutes):** browse → customise → cart → checkout → confirmation.
 
-<!--
-  HOW TO ADD YOUR VIDEO (choose ONE option, then delete the others):
-
-  OPTION A – Upload straight to GitHub (best, plays inside the README)
-    1. On github.com open this README.md and click the pencil icon (Edit).
-    2. Drag your .mp4 file into the editor, right here.
-    3. GitHub inserts a link like https://github.com/user-attachments/assets/...
-       Keep that line, delete the other options, then click "Commit changes".
-    Note: the file must be small enough for GitHub (about 10 MB on free accounts).
-    Tip: record at a lower quality or trim the video if it is bigger.
-
-  OPTION B – YouTube (unlisted) or Google Drive link, shown as a clickable picture
-    [![Watch the demo](screenshots/video-thumbnail.png)](PASTE-YOUR-VIDEO-LINK-HERE)
-
-  OPTION C – Video file stored in the repo
-    [Watch the demo video](demo/foodchow-demo.mp4)
--->
-
-PASTE YOUR VIDEO LINK OR DRAG YOUR VIDEO HERE
+https://github.com/user-attachments/assets/95185e0a-1b87-4afc-9227-458a6eaf990e
 
 ---
 
