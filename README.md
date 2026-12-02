@@ -156,4 +156,4 @@ The FoodChow server does not send its full HTTPS certificate chain, so some phon
 
 ## 👤 Author
 
-**YOUR NAME** – [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+**Chandan** – [GitHub](https://github.com/ConnectedDEX) · [LinkedIn](https://www.linkedin.com/in/chandan-mondal-/)
