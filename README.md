@@ -150,4 +150,4 @@ To fix it once the folder is known, add it to `imageBases`.
 
 ## 👤 Author
 
-**YOUR NAME** – [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+**Chandan** – [GitHub](https://github.com/ConnectedDEX) · [LinkedIn](https://www.linkedin.com/in/chandan-mondal-/)
