@@ -20,10 +20,24 @@ FoodChow is a Flutter food-ordering app for Android. It loads a live restaurant 
 ---
 
 ## 🎬 Demo video
-
-> **Full ordering walkthrough (about 3 minutes):** browse → customise → cart → checkout → confirmation.
-
-https://github.com/user-attachments/assets/95185e0a-1b87-4afc-9227-458a6eaf990e
+<table>
+  <tr>
+    <td width="280" align="center">
+      <video src="https://github.com/user-attachments/assets/95185e0a-1b87-4afc-9227-458a6eaf990e" width="260" controls muted></video>
+    </td>
+    <td valign="top">
+      <b>Full ordering walkthrough (about 3 minutes)</b>
+      <ul>
+        <li>Browse the menu and search or filter dishes</li>
+        <li>Customise a dish with size and extras</li>
+        <li>Add to the cart and change quantities</li>
+        <li>Check out and see the order confirmation</li>
+        <li>Check out the favorite section</li>
+        <li>Showing the theme settings</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
