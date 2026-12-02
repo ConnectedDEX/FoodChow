@@ -13,6 +13,12 @@ Dark, food-tinted UI built with Flutter.
 
 ---
 
+## 📖 About
+
+FoodChow is a Flutter food-ordering app for Android. It loads a live restaurant menu from the FoodChow API, lets you customise dishes with sizes, extras and preferences, keeps a saved cart, and walks you through checkout to an order confirmation. It has light and dark themes and saves favorites on the device. Built with Flutter and Provider as an internship task.
+
+---
+
 ## 🎬 Demo video
 
 > **Full ordering walkthrough (about 3 minutes):** browse → customise → cart → checkout → confirmation.
@@ -41,8 +47,6 @@ PASTE YOUR VIDEO LINK OR DRAG YOUR VIDEO HERE
 
 ## 📸 Screenshots
 
-Save your screenshots in a folder called `screenshots/` with the names below.
-
 | Home menu | Dish details | Cart |
 |:---:|:---:|:---:|
 | <img src="screenshots/01-home.png" width="220"> | <img src="screenshots/02-item-detail.png" width="220"> | <img src="screenshots/03-cart.png" width="220"> |
@@ -50,10 +54,6 @@ Save your screenshots in a folder called `screenshots/` with the names below.
 | Checkout | Order confirmation | Favorites |
 |:---:|:---:|:---:|
 | <img src="screenshots/04-checkout.png" width="220"> | <img src="screenshots/05-order-confirmation.png" width="220"> | <img src="screenshots/06-favorites.png" width="220"> |
-
-| Light theme | Dark theme | Search / filters |
-|:---:|:---:|:---:|
-| <img src="screenshots/07-light-theme.png" width="220"> | <img src="screenshots/08-dark-theme.png" width="220"> | <img src="screenshots/09-search.png" width="220"> |
 
 ---
 
@@ -145,6 +145,12 @@ lib/
 The menu API returns only image **file names** (for example `item20261116145744.jpg`), not full addresses, and the image folder is not documented. The app tries the folders listed in `ApiConstants.imageBases` (`lib/core/constants.dart`) and remembers the one that works. In testing, none of the folders tried served these files, so the real folder is still unknown. Only 22 of the 60 dishes have a photo name in the data. When no photo loads, the app shows a bundled illustration, so it never shows a broken image.
 
 To fix it once the folder is known, add it to `imageBases`.
+
+---
+
+## 🔒 Note on the server certificate
+
+The FoodChow server does not send its full HTTPS certificate chain, so some phones reject it with `CERTIFICATE_VERIFY_FAILED` even though Chrome accepts it. The app therefore trusts certificates only for FoodChow's own host names (see `lib/main.dart`); every other site is still fully verified.
 
 ---
 
