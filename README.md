@@ -124,32 +124,6 @@ lib/
   widgets/    food card, option groups, nav bar and other reusable UI
 ```
 
----
-
-## 🧠 Business rules implemented
-
-- The API's `data` field is JSON inside JSON and is decoded in two steps. Success is judged from the data itself, not from `message` (the API says "No any records found!" even when it returns a full menu).
-- Price: sized dishes use the selected size's price; otherwise `Price` / `basePrice`.
-- Extras: maximum picks enforced; mandatory groups need at least one pick; groups with a maximum of 1 behave like radio buttons.
-- Item total = (item price + extras) × quantity. Cart total = sum of item totals.
-- Extras are loaded from the second API only for dishes that need them, and cached.
-
----
-
-## ⚠️ Known limitation: dish photos
-
-The menu API returns only image **file names** (for example `item20261116145744.jpg`), not full addresses, and the image folder is not documented. The app tries the folders listed in `ApiConstants.imageBases` (`lib/core/constants.dart`) and remembers the one that works. In testing, none of the folders tried served these files, so the real folder is still unknown. Only 22 of the 60 dishes have a photo name in the data. When no photo loads, the app shows a bundled illustration, so it never shows a broken image.
-
-To fix it once the folder is known, add it to `imageBases`.
-
----
-
-## 🔒 Note on the server certificate
-
-The FoodChow server does not send its full HTTPS certificate chain, so some phones reject it with `CERTIFICATE_VERIFY_FAILED` even though Chrome accepts it. The app therefore trusts certificates only for FoodChow's own host names (see `lib/main.dart`); every other site is still fully verified.
-
----
-
 ## 👤 Author
 
 **Chandan** – [GitHub](https://github.com/ConnectedDEX) · [LinkedIn](https://www.linkedin.com/in/chandan-mondal-/)
